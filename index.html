@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 4</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+
+<button onclick="showPage('home')">Home</button>
+
+<button onclick="showPage('register')">Register</button>
+
+<button onclick="toggleTheme()">Theme</button>
+
+</nav>
+
+<section id="home" class="page">
+
+<h1>Welcome to Cognifyz</h1>
+
+<p id="welcome"></p>
+
+</section>
+
+<section id="register" class="page">
+
+<h2>Registration Form</h2>
+
+<form id="myForm">
+
+<input
+type="text"
+id="name"
+placeholder="Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email"
+required>
+
+<span id="emailMsg"></span>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+<div id="strength"></div>
+
+<input
+type="password"
+id="confirm"
+placeholder="Confirm Password"
+required>
+
+<span id="match"></span>
+
+<label>
+
+<input
+type="checkbox"
+onclick="showPassword()">
+
+Show Password
+
+</label>
+
+<textarea
+id="message"
+placeholder="Message"></textarea>
+
+<p>
+
+Characters:
+<span id="count">0</span>
+
+</p>
+
+<button>
+
+Register
+
+</button>
+
+</form>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

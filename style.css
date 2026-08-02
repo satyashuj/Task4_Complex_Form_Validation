@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#fff;
+    transition:.4s;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    padding:20px;
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(10px);
+}
+
+nav button{
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:#ffffff;
+    color:#333;
+    cursor:pointer;
+    transition:.3s;
+}
+
+nav button:hover{
+    transform:scale(1.08);
+    background:#00d4ff;
+    color:white;
+}
+
+.page{
+    display:none;
+    max-width:700px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:15px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+
+#home{
+    display:block;
+    text-align:center;
+}
+
+h1,h2{
+    margin-bottom:20px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#00d4ff;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#008cff;
+    transform:translateY(-3px);
+}
+
+#strength,
+#emailMsg,
+#match{
+    font-weight:bold;
+}
+
+.dark{
+    background:linear-gradient(135deg,#0f172a,#020617);
+}
+
+.blue{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+}
+
+.green{
+    background:linear-gradient(135deg,#16a34a,#4ade80);
+}
+
+.red{
+    background:linear-gradient(135deg,#dc2626,#fb7185);
+}
+
+
+/* =========================
+   Tablet (768px)
+========================= */
+
+@media (max-width:768px){
+
+    nav{
+        flex-wrap:wrap;
+        gap:10px;
+        padding:15px;
+    }
+
+    nav button{
+        padding:10px 16px;
+        font-size:15px;
+    }
+
+    .page{
+        width:90%;
+        margin:30px auto;
+        padding:20px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:26px;
+    }
+
+    input,
+    textarea,
+    button{
+        font-size:16px;
+    }
+}
+
+
+/* =========================
+   Mobile (576px)
+========================= */
+
+@media (max-width:576px){
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    nav button{
+        width:90%;
+    }
+
+    .page{
+        width:95%;
+        padding:18px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    input,
+    textarea{
+        font-size:15px;
+        padding:10px;
+    }
+
+    button{
+        width:100%;
+        font-size:16px;
+        padding:12px;
+    }
+}
+
+
+/* =========================
+   Small Mobile (400px)
+========================= */
+
+@media (max-width:400px){
+
+    body{
+        padding:10px;
+    }
+
+    nav{
+        padding:10px;
+    }
+
+    .page{
+        margin:20px auto;
+        padding:15px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+
+    input,
+    textarea{
+        font-size:14px;
+    }
+
+    nav button,
+    button{
+        font-size:14px;
+    }
+}
